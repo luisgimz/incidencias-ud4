@@ -115,3 +115,48 @@ button {
     border-radius: 8px;
     padding: 1rem;
 }
+
+/* Radios */
+fieldset label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    margin: 6px 0 6px 0;
+    cursor: pointer;
+}
+
+input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    margin-right: 4px;
+    cursor: pointer;
+}
+
+/* Botones */
+.botones {
+    display: flex;
+    gap: 16px;
+}
+
+.btn-enviar {
+    background-color: #1d4ed8;
+    color: #ffffff;
+}
+
+.btn-limpiar {
+    background-color: #ffffff;
+    color: #333333;
+    border: 2px solid #888888;
+}
+
+.btn-limpiar:hover {
+    background-color: #f0f0f0;
+}
+
+/* Contador */
+.contador {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #333333;
+}
